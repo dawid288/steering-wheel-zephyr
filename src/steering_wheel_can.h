@@ -9,10 +9,10 @@
 #include <zephyr/kernel.h>
 #include <zephyr/device.h>
 #include <zephyr/logging/log.h>
-#include "gpio.h"
-#include "can.h"
-#include "can_ids.h"
-#include "candef.h"
+#include <hydrogreen/peripherals/gpio.h>
+#include <hydrogreen/peripherals/can.h>
+#include <hydrogreen/can/can_ids.h>
+#include <hydrogreen/can/candef.h>
 #include "steering_wheel_display.h"
 #include "steering_wheel_inputs.h"
 

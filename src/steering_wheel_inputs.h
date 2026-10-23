@@ -12,9 +12,9 @@
 #include <zephyr/input/input.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
 #include <lvgl.h>
-#include "gpio.h"
-#include "can.h"
-#include "can_ids.h"
+#include <hydrogreen/peripherals/gpio.h>
+#include <hydrogreen/peripherals/can.h>
+#include <hydrogreen/can/can_ids.h>
 #include "ui.h"
 #include "steering_wheel_display.h"
 #include "steering_wheel_can.h"
